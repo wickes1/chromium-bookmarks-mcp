@@ -20,7 +20,7 @@
     },
     "apps/mcp-server": {
       "name": "chromium-bookmarks-mcp",
-      "version": "0.2.3",
+      "version": "0.2.4",
       "bin": {
         "chromium-bookmarks-mcp": "dist/index.js",
       },
